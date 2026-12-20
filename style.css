@@ -1,4 +1,10 @@
     body {background-color:rgb(62,62,66);}
+    h1, h2, h3 {
+        margin-top: 4px;
+        margin-bottom: 4px;
+    }
     h1 {color:white;}
+    h3 {color:darkgray;}
     p {color:whitesmoke;}
     a {color:lightskyblue;}
+    ul {color:white;}
